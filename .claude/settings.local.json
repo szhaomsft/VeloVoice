@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.microsoft.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:linguistics.berkeley.edu)",
+      "WebFetch(domain:github.com)",
+      "Bash(ls \"C:\\\\VibeCoding\\\\eloquencetts\\\\src\\\\core\"\" 2>/dev/null || mkdir -p \"C:VibeCodingeloquencettssrccore \")",
+      "Bash(find:*)",
+      "Bash(export PATH=\"/c/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin:$PATH\")",
+      "Bash(cmake --build:*)",
+      "Bash(./build/tools/Release/eloquence_test.exe:*)",
+      "Bash(cmake:*)",
+      "Bash(./build/tools/Release/diag.exe:*)",
+      "Bash(where.exe:*)",
+      "Bash(\"/c/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/MSBuild.exe\" /c/VibeCoding/eloquencetts/build/EloquenceTTS.sln /p:Configuration=Release /m:*)",
+      "Bash(\"C:\\\\VibeCoding\\\\eloquencetts\\\\build\\\\tools\\\\Release\\\\diag.exe\":*)",
+      "Bash(\"C:\\\\VibeCoding\\\\eloquencetts\\\\build\\\\tools\\\\Release\\\\eloquence_test.exe\":*)",
+      "Bash(\"C:\\\\VibeCoding\\\\eloquencetts\\\\build\\\\tests\\\\Release\\\\test_pipeline.exe\":*)",
+      "Bash(ls:*)",
+      "Bash(\"/c/Program Files/Microsoft Visual Studio/2022/\"*/Common7/IDE/devenv.exe)",
+      "Bash(/?)",
+      "Bash(\"/c/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/MSBuild.exe\":*)",
+      "Bash(\"C:/VibeCoding/eloquencetts/build/tools/Release/eloquence_test.exe\":*)",
+      "Bash(\"C:/VibeCoding/eloquencetts/build/tests/Release/test_pipeline.exe\":*)",
+      "Bash(\"C:/VibeCoding/eloquencetts/build/tools/Release/diag.exe\":*)",
+      "Bash(tree:*)",
+      "Bash(wc:*)",
+      "Bash(copy:*)",
+      "Bash(\"C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe\" -B:*)",
+      "Bash(\"C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe\" --build build --config Release)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
